@@ -16,10 +16,39 @@ export default function TabLayout() {
         headerShown: false,
         tabBarButton: HapticTab,
       }}>
+
+      {/* Bài 1 */}
       <Tabs.Screen
         name="index"
         options={{
           title: 'Home',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+        }}
+      />
+
+      {/* Bài 2 */}
+      <Tabs.Screen
+        name="counter"
+        options={{
+          title: 'cnt',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+        }}
+      />
+
+      {/* Bài 3 */}
+      <Tabs.Screen
+        name="weather"
+        options={{
+          title: 'weather',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+        }}
+      />
+
+      {/* Bài 4 */}
+      <Tabs.Screen
+        name="todolist"
+        options={{
+          title: 'todo',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
         }}
       />
